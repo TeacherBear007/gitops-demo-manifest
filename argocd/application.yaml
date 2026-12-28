@@ -6,7 +6,11 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/TeacherBear007>/gitops-demo-manifest.git
+<<<<<<< HEAD
+    repoURL: https://github.com/TeacherBear007/gitops-demo-manifest.git
+=======
+    repoURL: https://github.com/TeacherBear007/gitops-demo-manifest.git
+>>>>>>> 230b32e (update argocd application repoURL)
     targetRevision: main
     path: .
   destination:
