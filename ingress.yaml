@@ -1,0 +1,19 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: gitops-demo
+  namespace: gitops-demo
+spec:
+  # K3s thường cài Traefik mặc định. Với Minikube + ingress addon, đổi thành nginx.
+  ingressClassName: traefik
+  rules:
+    - host: gitops-demo.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: gitops-demo
+                port:
+                  number: 80
